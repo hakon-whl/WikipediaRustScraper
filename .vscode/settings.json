@@ -1,0 +1,42 @@
+{
+  // Klassisches, deterministisches LSP-Autocomplete via rust-analyzer (ohne KI-Vorschläge)
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.enable": {
+    "*": false
+  },
+  "editor.quickSuggestions": {
+    "other": "on",
+    "comments": "off",
+    "strings": "off"
+  },
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.parameterHints.enabled": true,
+
+  // Rust: Automatisches Formatieren & Live-Clippy beim Speichern
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+    "editor.formatOnSave": true
+  },
+  "rust-analyzer.check.command": "clippy",
+  "rust-analyzer.check.allTargets": true,
+  "rust-analyzer.cargo.allFeatures": true,
+  // Eigenes target-Verzeichnis verhindert Lock-Konflikte zwischen VS Code und Terminal-Cargo
+  "rust-analyzer.cargo.targetDir": true,
+  "rust-analyzer.completion.autoimport.enable": true,
+  "rust-analyzer.completion.postfix.enable": true,
+  "rust-analyzer.completion.callable.snippets": "fill_arguments",
+
+  // Inlay Hints für Typen, Methoden-Ketten & Parameter
+  "rust-analyzer.inlayHints.typeHints.enable": true,
+  "rust-analyzer.inlayHints.chainingHints.enable": true,
+  "rust-analyzer.inlayHints.parameterHints.enable": true,
+  "rust-analyzer.inlayHints.closingBraceHints.enable": true,
+
+  // target/ aus File-Watcher und Suche ausnehmen
+  "files.watcherExclude": {
+    "**/target/**": true
+  },
+  "search.exclude": {
+    "**/target/**": true
+  }
+}

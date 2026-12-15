@@ -1,0 +1,4 @@
+[alias]
+lint = "clippy --all-targets --all-features"
+lint-fix = "clippy --all-targets --all-features --fix --allow-dirty --allow-staged"
+fmt-check = "fmt --all -- --check"
