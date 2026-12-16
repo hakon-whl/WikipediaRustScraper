@@ -4,6 +4,13 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+charming = "0.7.0"
+reqwest = { version = "0.13.5", features = ["json"] }
+scraper = "0.29.0"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "sync", "time"] }
+url = "2.5.9"
 
 [lints.rust]
 unsafe_code = "warn"
